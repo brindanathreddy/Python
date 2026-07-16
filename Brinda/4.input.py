@@ -1,0 +1,5 @@
+website=input('please enter your webstie name:')
+print("info@",website)
+print('support@',website)
+print('www.',website)
+print('we will reach out to you soon about',website)
